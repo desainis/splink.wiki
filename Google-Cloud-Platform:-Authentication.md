@@ -29,7 +29,7 @@
 12. Paste your **encrypted** credentials from Step 9 and click submit.   
  
 <details>
-<summary>Splink - PGP Public Key</summary>
+<summary>Splink - GPG Public Key</summary>
 
 ```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
