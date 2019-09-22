@@ -4,7 +4,7 @@
 3. Import our public key by: `gpg --import public_key`
 4. Encrypt your credentials as json by: `gpg --armor --recipient splink-setup@splink.com --encrypt secrets.json`
 5. In slack type `splink setup` and click the Google Cloud Platform.
-6. Input the encrypted message and click submit.
+6. Input the **encrypted** message and click submit.
 
 # Mac OSx
 1. Ensure `gpg` is installed on your OSx machine.
